@@ -1,0 +1,22 @@
+body{
+    margin: 0;
+    padding:0;
+    background-color: rgb(167, 192, 198);
+}
+
+p{
+    margin: 2px 0;
+}
+
+#price-icon img{
+    width: 15px;
+    height: 15px;
+}
+
+#stock1{
+    padding: 10px 20px;
+    width: 100px;
+    margin: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
